@@ -1,5 +1,7 @@
 <img width="1240" height="555" alt="image" src="https://github.com/user-attachments/assets/a0ebff79-05f0-42be-9087-dfff749963ca" />
 
+# Steps
+
 ## Step 1
 
 The data acquisitor [insert folder link] is responsible for
@@ -37,6 +39,8 @@ The deserializer will read the JSON data from S3 bucket and populate the databas
 
 The visualizer in Prod allows us to quickly add POIs (points of interest) that users can immediately see.
 
-## Excalidraw Files
+# Excalidraw Files
+
+## Newest
 
 [cmumaps-data-flow.excalidraw.json](https://github.com/user-attachments/files/23433768/cmumaps-data-flow.excalidraw.json)
