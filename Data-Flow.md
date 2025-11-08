@@ -36,3 +36,8 @@ The deserializer will read the JSON data from S3 bucket and populate the databas
 ## Step 6
 
 The visualizer in Prod allows us to quickly add POIs (points of interest) that users can immediately see.
+
+## Excalidraw Files
+
+[cmumaps-data-flow.excalidraw.json](https://github.com/user-attachments/files/23433740/cmumaps-data-flow.excalidraw.json)
+
