@@ -45,22 +45,22 @@ The visualizer in Prod allows us to quickly add POIs (points of interest) that u
 
 [cmumaps-data-flow.excalidraw.json](https://github.com/user-attachments/files/23433768/cmumaps-data-flow.excalidraw.json)
 
-![image.png](attachment:75ae5585-f117-4092-8a8f-920ddc325ea5:image.png)
+<img width="1405" height="612" alt="image" src="https://github.com/user-attachments/assets/ad13206d-61d9-444e-bb37-740d1daa627b" />
 
 ## August 2, 2025
 
 [cmumaps-data-flow.excalidraw.json](https://github.com/user-attachments/files/23433944/cmumaps-data-flow.excalidraw.json)
 
-![image.png](attachment:fe0e0d33-8d18-4f91-8ce0-ba3eb7aa78c4:image.png)
+<img width="1405" height="612" alt="image" src="https://github.com/user-attachments/assets/9c201238-b2aa-4418-93ec-e5bcaeaac63f" />
 
 ## June 19, 2025
 
 [cmumaps-data-flow.excalidraw.json](https://github.com/user-attachments/files/23433949/cmumaps-data-flow.excalidraw.json)
 
-![image.png](attachment:a82cb3dd-6e0c-426f-aba8-c02a67a9eb1d:image.png)
+<img width="1405" height="612" alt="image" src="https://github.com/user-attachments/assets/83affefe-5660-407b-8a75-df78bb37bd01" />
 
 ## May 16, 2025
 
 [cmumaps-data-flow.excalidraw.json](https://github.com/user-attachments/files/23433950/cmumaps-data-flow.excalidraw.json)
 
-![image.png](attachment:43861cd8-141f-4eb4-96e8-27a0a76d7444:image.png)
+<img width="1408" height="523" alt="image" src="https://github.com/user-attachments/assets/3b340d9d-8344-409c-a819-2f1f55609efc" />
