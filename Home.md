@@ -1,1 +1,1 @@
-Welcome to the cmumaps wiki!
+Welcome to the CMU Maps wiki!
