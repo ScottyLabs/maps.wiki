@@ -1,8 +1,6 @@
 <img width="1240" height="555" alt="image" src="https://github.com/user-attachments/assets/a0ebff79-05f0-42be-9087-dfff749963ca" />
 
-# Data Flow
-
-# Step 1
+## Step 1
 
 The data acquisitor [insert folder link] is responsible for
 
@@ -15,11 +13,11 @@ The data acquisitor [insert folder link] is responsible for
     - Useful file: https://github.com/ScottyLabs/cmumaps-data-visualization-deprecated/blob/main/public/python/api/walkway_detection.py
 - And store all data in JSON files in [S3 buckets](https://minio.scottylabs.org/browser/cmumaps)
 
-# Step 2
+## Step 2
 
 The [deserializer](https://github.com/ScottyLabs/cmumaps/tree/main/apps/data/floorplans/deserializer) will read the JSON data from S3 bucket and populate the database in Staging. 
 
-# Step 3
+## Step 3
 
 In this step, the [visualizer](https://www.notion.so/CMU-Maps-Data-Visualizer-Documentation-20396192554c80ac9daee627cd3f852b?pvs=21) in Staging allows us to visually verify the integrity of the graph and polygons. Then, the visualizer allows the floor to be placed in geo coordinates. 
 
@@ -27,14 +25,14 @@ In this step, the [visualizer](https://www.notion.so/CMU-Maps-Data-Visualizer-Do
 
 *Note: we want to do this step in staging so users will not see unplaced floor data.*
 
-# Step 4
+## Step 4
 
 The [serializer](https://github.com/ScottyLabs/cmumaps/tree/main/apps/data/floorplans/serializer) will read from the database and serialize the data to JSONs in S3 bucket. 
 
-# Step 5
+## Step 5
 
 The deserializer will read the JSON data from S3 bucket and populate the database in Prod.
 
-# Step 6
+## Step 6
 
 The visualizer in Prod allows us to quickly add POIs (points of interest) that users can immediately see.
