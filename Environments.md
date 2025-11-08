@@ -1,6 +1,4 @@
-# Environments
-
-## Production
+# Production
 
 **Vercel**: production 
 
@@ -13,7 +11,7 @@
 
 **Clerk**: production
 
-## Staging
+# Staging
 
 **Vercel**: staging
 
@@ -26,7 +24,7 @@
 
 **Clerk**: development
 
-## Development
+# Development
 
 **Vercel**: preview (connect to a specific branch in [Domains page](https://vercel.com/scottylabs/cmumaps-visualizer/settings/domains))
 
