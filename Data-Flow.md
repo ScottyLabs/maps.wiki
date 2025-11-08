@@ -2,10 +2,6 @@
 
 # Data Flow
 
-[cmumaps-data-flow.excalidraw](cmumaps-data-flow.excalidraw)
-
-![image.png](image.png)
-
 # Step 1
 
 The data acquisitor [insert folder link] is responsible for
