@@ -1,0 +1,1 @@
+https://github.com/ScottyLabs/cmumaps/settings/rules
