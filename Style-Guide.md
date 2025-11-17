@@ -12,13 +12,15 @@
 
 ### JSON
 
-**File name**: kebab-case
+**File names**: kebab-case
 
 **Fields**: camelCase
 
 ### Python
 
 **Everything**: snake_case
+
+**Constants**: SCREAM_CASE
 
 ### Everything Else
 
