@@ -1,6 +1,6 @@
 # Style Guide
 
-## For Code
+## Case Styles
 
 ### Typescript
 
@@ -23,6 +23,18 @@
 ### Everything Else
 
 **kebab-case**: (github-branch-name, image-name, folder-name)
+
+## Function Declarations
+
+### Typescript
+
+Use `const` over `function` for function declarations.
+
+```typescript
+const myFunction = () => {
+  return "Hello, world!";
+};
+```
 
 ## Special Words
 
