@@ -18,11 +18,44 @@ The dev container setup is recommended and automated, but if you prefer to set u
    1. `bun run vault:setup`
    2. `bun run vault:pull all local`
 
-## Run the Applications
+## Database
 
-1. Follow the instructions in the [server README](apps/server/README.md) to start the server.
+Push the database schema by running the following command in `apps/server`:
 
-2. Keeps the server running and open another terminal. Follow the instructions in [apps/data/README.md](apps/data/README.md) to populate the database.
+```zsh
+bunx prisma db push
+```
+
+### Troubleshooting
+
+If you see errors about 'port in use', use `lsof -i :5432` to find the process using that port and kill it with `kill -9 <PID>`.
+
+## Running the Server
+
+Run the server by running the following command in `apps/server`:
+
+```zsh
+bun run dev
+```
+
+Navigate to <http://localhost/buildings> and make sure it shows `{}` instead of an internal server error.
+
+Keeps the server running and open another terminal. 
+
+## Populating the Database
+
+1. Create and activate a virtual environment by running the following commands in the root directory:
+
+   ```zsh
+   python3 -m venv venv
+   source venv/bin/activate
+   ```
+
+2. Run the following command in `apps/data` to install the requirements:
+
+   ```zsh
+    pip3 install -r requirements.txt
+   ```
 
 3. To populate the database, run the following command in `apps/data`:
 
@@ -32,4 +65,6 @@ The dev container setup is recommended and automated, but if you prefer to set u
 
 4. You can kill the server after the database is populated, so the port is available in the next step.
 
-5. Follow the instructions in [apps/web/README.md](apps/web/README.md) or [apps/visualizer/README.md](apps/visualizer/README.md) to start developing on the web or visualizer!
+## Running the Web or Visualizer
+
+Follow the instructions in [web README](https://github.com/ScottyLabs/cmumaps/tree/main/apps/web) or [visualizer README](https://github.com/ScottyLabs/cmumaps/tree/main/apps/visualizer) to start developing on the web or visualizer!
