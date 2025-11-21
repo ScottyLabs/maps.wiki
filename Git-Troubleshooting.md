@@ -1,6 +1,6 @@
 ## Git Push Troubleshooting
 
-You won't be able to git push inside the container due to permission issue. Make sure to run git push outside the container
+Make sure to `git push` outside the container, as you won't be able to `git push` inside the container due to permission issue.
 
 ## Committing Tips
 
