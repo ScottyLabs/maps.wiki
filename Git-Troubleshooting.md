@@ -1,3 +1,9 @@
+## Git Push Troubleshooting
+
+You won't be able to git push inside the container due to permission issue. Make sure to run git push outside the container
+
+## Committing Tips
+
 If you aren't allowed to commit, try the following:
 
 1. Make sure you are using a [conventional commit message](https://www.conventionalcommits.org/en/v1.0.0/).
