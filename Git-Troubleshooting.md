@@ -8,4 +8,7 @@ If you aren't allowed to commit, try the following:
 
 1. Make sure you are using a [conventional commit message](https://www.conventionalcommits.org/en/v1.0.0/).
 2. Run `bun run check` and try to fix the errors.
-3. If you believe the errors are not related to your code changes, try syncing with `git pull`, `bun run secrets:pull all all`, and `bun run sync`. 
+3. If you believe the errors are not related to your code changes, try syncing with 
+- `git pull`
+- `bun run secrets:pull all all`
+- `bun run sync`
