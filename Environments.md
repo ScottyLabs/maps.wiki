@@ -1,9 +1,13 @@
-# Production
+# Environments
 
-**Vercel**: production 
+## Production
 
-- [maps.scottylabs.org](http://maps.scottylabs.org)
-- [floorplans.scottylabs.org](http://floorplans.scottylabs.org)
+The production environment is version used by the public users.
+
+**Vercel**: production
+
+- CMU Maps: [maps.scottylabs.org](http://maps.scottylabs.org)
+- Visualizer: [floorplans.scottylabs.org](http://floorplans.scottylabs.org)
 
 **Railway**: production
 
@@ -11,12 +15,14 @@
 
 **Clerk**: production
 
-# Staging
+## Staging
+
+The staging environment is version used by the development team for testing before merging to main.
 
 **Vercel**: staging
 
-- [maps.slabs-staging.org](http://maps.slabs-staging.org)
-- [floorplans.slabs-staging.org](http://floorplans.slabs-staging.org)
+- CMU Maps: [maps.slabs-staging.org](http://maps.slabs-staging.org)
+- Visualizer: [floorplans.slabs-staging.org](http://floorplans.slabs-staging.org)
 
 **Railway**: staging
 
@@ -24,15 +30,16 @@
 
 **Clerk**: development
 
-# Development
+## Development
 
-**Vercel**: preview (connect to a specific branch in [Domains page](https://vercel.com/scottylabs/cmumaps-visualizer/settings/domains))
+The development environment is used for verifying a PR before merging to staging.
 
-- [maps.slabs-dev.org](http://maps.slabs-dev.org)
-- [floorplans.slabs-dev.org](http://floorplans.slabs-dev.org)
-- ^https:\/\/cmumaps-staging-[0-9a-zA-Z]{9}-scottylabs\.vercel\.app$
+**Vercel**: preview
 
-**Railway**: development (connects to a specific branch)
+- CMU Maps: ^https:\/\/cmumaps-[0-9a-zA-Z]{9}-scottylabs\.vercel\.app$
+- Visualizer: none since staging is more than enough testing for this internal tool.
+
+**Railway**: development (default connected to the staging branch, but can be changed to a specific branch as needed for api testing)
 
 - [api.maps.slabs-dev.org](http://api.maps.slabs-dev.org)
 
