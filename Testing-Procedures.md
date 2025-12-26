@@ -1,5 +1,3 @@
-# Testing Procedures
-
 ## Building Info Card Test
 
 1. Go to website
