@@ -9,6 +9,7 @@ The dev container setup is recommended and automated, but if you prefer to set u
 - Install jq (<https://jqlang.org/download/>)
 - Install ruff (<https://docs.astral.sh/ruff/installation/>)
 - Install Python 3 (<https://www.python.org/downloads/>)
+- Install editorconfig-checker (<https://github.com/editorconfig-checker/editorconfig-checker?tab=readme-ov-file#quickstart>)
 
 ## Install Bun Dependencies
 
