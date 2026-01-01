@@ -4,6 +4,8 @@
 >
 > *Source: [VS Code Remote Containers – Known Limitations](https://code.visualstudio.com/docs/devcontainers/containers#_known-limitations)*
 
+The easiest option is to run `git push` from command line outside the dev container. 
+
 ## Committing Tips
 
 If you aren't allowed to commit, try the following:
