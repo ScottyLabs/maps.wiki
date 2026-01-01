@@ -86,7 +86,7 @@ When changes are requested, the reviewer will usually mark the PR as a draft aga
 - If it's marked as ready for review, it means there is nothing more for you to do until the reviewer has time to review it.
 
 After any number of back-and-forth cycles, a reviewr (usually Yuxiang who often gives the final say) will merge your PR. All your commits will be rebased on the `staging` branch. This keeps the Git history linear and easy to follow.
-After each [ScottyLabs work session](https://github.com/ScottyLabs/cmumaps/wiki/Communication),
+During each [ScottyLabs work session](https://github.com/ScottyLabs/cmumaps/wiki/Communication),
 the `staging` branch will be merged into the `main` branch, updaing <https://cmumaps.com>.
 
  🎉 **Congratulations** on landing your successful contribution! Ping the reviewer in the
