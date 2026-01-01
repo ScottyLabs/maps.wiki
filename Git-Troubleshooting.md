@@ -4,8 +4,6 @@
 >
 > *Source: [VS Code Remote Containers – Known Limitations](https://code.visualstudio.com/docs/devcontainers/containers#_known-limitations)*
 
-Make sure to `git push` outside the container, as you won't be able to `git push` inside the container due to permission issue.
-
 ## Committing Tips
 
 If you aren't allowed to commit, try the following:
