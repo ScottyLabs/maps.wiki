@@ -1,5 +1,9 @@
 ## Git Push Troubleshooting
 
+> If you clone a Git repository using SSH and your SSH key has a passphrase, VS Code's pull and sync features may hang when running remotely. Either use an SSH key without a passphrase, clone using HTTPS, or run git push from the command line to work around the issue.
+>
+> *Source: [VS Code Remote Containers – Known Limitations](https://code.visualstudio.com/docs/devcontainers/containers#_known-limitations)*
+
 Make sure to `git push` outside the container, as you won't be able to `git push` inside the container due to permission issue.
 
 ## Committing Tips
