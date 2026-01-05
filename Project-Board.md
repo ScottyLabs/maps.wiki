@@ -10,4 +10,4 @@ For view filtered by type, we don't display types and display scopes.
 
 We display in the order of priority, type, labels.
 
-Use priority to move issues up.
+We sort in the order of priority, types/labels.
