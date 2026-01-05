@@ -18,12 +18,12 @@ when you believe your code implements the needed functionality and doesn't intro
 ### Title and description
 
 Please make sure to [link the corresponding issue](<https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/>)
-in the description of the PR.
-
-It will be helpful for the reviewers if you take a few minutes to write about
-what you changed and include relevant screenshots or video clips.
-Avoid revealing sensitive information (including any detailed floorplan)
-by using a Google Drive link that can be shared with anyone in CMU.
+in the description of the PR. Make sure to address the acceptance criteria of the issue,
+with relevant screenshots or video clips if applicable. Avoid revealing sensitive
+information (including any detailed floorplan) by using a Google Drive link with
+the "Anyone in CMU with the link can view" access permission. It will also be
+very helpful for the reviewers if you take a few minutes to write about what
+you changed.
 
 If you have concerns about a certain approach you took or if a certain part of
 your code is as clean as it could be, you can leave comments on lines of your
