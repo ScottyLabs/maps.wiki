@@ -11,3 +11,7 @@ For views filtered by scope, we don't display scopes and display types.
 For view filtered by type, we don't display types and display scopes.
 
 We sort in the order of priority, types/labels.
+
+Field sum by count.
+
+The slice by should be empty. Use any slice by you need but don't save the change.
