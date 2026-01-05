@@ -95,4 +95,5 @@ to be added to the [CMU Maps team](https://github.com/ScottyLabs/governance/blob
 
 ### Acknowledgment
 
-The writing is adapted from the [Graphite contribution guide](https://graphite.art/volunteer/guide/starting-a-task/submitting-a-contribution/).
+The writing is adapted from the [Graphite contribution guide](https://graphite.art/volunteer/guide/starting-a-task/submitting-a-contribution/). One of the former tech leads is a [contributor](https://github.com/GraphiteEditor/Graphite/commit/8ca546c164c53bba35020528f0ae5bf2337f08b1) to the Graphite project and had to write 
+an analysis of its project processes in [17-313](https://cmu-313.github.io/hall-of-fame/#2025-fall)...
