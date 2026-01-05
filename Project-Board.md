@@ -4,4 +4,8 @@
 
 ## Notes
 
+For views filtered by scope, we don't display scopes and display types.
+
+For view filtered by type, we don't display types and display scopes.
+
 Use priority to move issues up.
