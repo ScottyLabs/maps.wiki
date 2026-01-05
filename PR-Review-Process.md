@@ -1,10 +1,10 @@
 ## Opening a Pull Request
 
 Once you have gotten your code far enough along that you are confident you'll be able to complete it, open a pull request (PR)
-to the `staging` branch. You might also do this earlier if a team lead requests to see your code in order to assist you.
+to the `staging` branch. You might also do this earlier if a maintainer requests to see your code in order to assist you.
 
 For a larger features, a PR should be opened once you have meaningful progress.
-That way, it can be kept safe on GitHub and the team lead can check in to see your status so your work is less of a mystery.
+That way, it can be kept safe on GitHub and the maintainer can check in to see your status so your work is less of a mystery.
 
 Here's the important part: when you open a PR, it should be marked as a draft unless it is currently ready for review.
 The left image shows how to open a new PR as a draft, and the right image shows how to convert an existing PR to a draft.
