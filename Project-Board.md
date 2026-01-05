@@ -4,10 +4,10 @@
 
 ## Notes
 
+We display fields in the order of priority, type, labels, so it is clear when an issue has a status.
+
 For views filtered by scope, we don't display scopes and display types.
 
 For view filtered by type, we don't display types and display scopes.
-
-We display fields in the order of priority, type, labels, so it is clear when an issue has a status.
 
 We sort in the order of priority, types/labels.
