@@ -1,5 +1,3 @@
-# Database
-
 ## Overview
 
 We use Postgres for the database. The database is hosted on Railway.
