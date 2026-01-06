@@ -3,4 +3,4 @@
 
 **Server**: [Express.js](https://expressjs.com/) + [TSOA](https://tsoa-community.github.io/docs/) 
 
-**DB**: [Prisma](https://www.prisma.io/) + [PostgreSQL](https://www.postgresql.org/)
+**DB**: [PostgreSQL](https://www.postgresql.org/) + [Prisma](https://www.prisma.io/)
