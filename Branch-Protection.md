@@ -1,1 +1,1 @@
-https://github.com/ScottyLabs/cmumaps/settings/rules
+Example rule set for protecting main and staging: https://github.com/ScottyLabs/cmumaps/settings/rules
