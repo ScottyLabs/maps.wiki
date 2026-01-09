@@ -1,6 +1,12 @@
 ## Database
 
-We use Postgres for the database. The database is hosted on Railway.
+We use Postgres for the database. The database is hosted on Railway. Use docker compose for local Postgres instance.
+
+### Database Model
+
+![Conceptual Model Diagram](diagrams/database-model.png)
+
+*You can regenerate this diagram by pasting the [linked code](diagrams/database-model.mermaid) into [Mermaid](https://www.mermaidchart.com/play).*
 
 ### How to access the database
 
