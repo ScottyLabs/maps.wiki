@@ -1,41 +1,12 @@
 ![Data Flow Diagram](dataflow/2026-01-08.png)
 *You can regenerate this diagram by pasting the [linked code](dataflow/2026-01-08.excalidraw) into [Excalidraw](https://www.excalidraw.com/).*
 
-# Steps
+## Environments
 
-## Step 1
+### Prod
 
-The data acquisitor [insert folder link] is responsible for
+- Production is the only environment with the serializer.
 
-- Scraping the outside graph from OSM
-- Scraping building outlines from [ESIM](https://services3.arcgis.com/Ew9YqyisUrOy56R6/ArcGIS/rest/services/CMU_Building_Features_Public_View/FeatureServer/2/query?where=1%3D1&fullText=&objectIds=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&resultType=none&distance=0.0&units=esriSRUnit_Meter&outDistance=&relationParam=&returnGeodetic=false&outFields=*&returnGeometry=true&returnCentroid=false&returnEnvelope=false&featureEncoding=esriDefault&multipatchOption=xyFootprint&maxAllowableOffset=&geometryPrecision=&outSR=&defaultSR=&datumTransformation=&applyVCSProjection=false&returnIdsOnly=false&returnUniqueIdsOnly=false&returnCountOnly=false&returnExtentOnly=false&returnQueryGeometry=false&returnDistinctValues=false&cacheHint=false&collation=&orderByFields=&groupByFieldsForStatistics=&returnAggIds=false&outStatistics=&having=&resultOffset=&resultRecordCount=&returnZ=false&returnM=false&returnTrueCurves=false&returnExceededLimitFeatures=true&quantizationParameters=&sqlFormat=none&f=pgeojson&token=)
-- Extracting polygons from the floorplans in the [FMS Website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q)
-  - Link each polygon with a room name, type, etc.
-    - [Full type definition](https://github.com/ScottyLabs/cmumaps/blob/main/packages/common/src/types/roomTypes.ts#L37-L70)
-  - Generate graphs from the polygons
-  - Useful file: <https://github.com/ScottyLabs/cmumaps-data-visualization-deprecated/blob/main/public/python/api/walkway_detection.py>
-- And store all data in JSON files in [S3 buckets](https://minio.scottylabs.org/browser/cmumaps)
+### Staging
 
-## Step 2
-
-The [deserializer](https://github.com/ScottyLabs/cmumaps/tree/main/apps/data/floorplans/deserializer) will read the JSON data from S3 bucket and populate the database in Staging.
-
-## Step 3
-
-In this step, the [visualizer](https://www.notion.so/CMU-Maps-Data-Visualizer-Documentation-20396192554c80ac9daee627cd3f852b?pvs=21) in Staging allows us to visually verify the integrity of the graph and polygons. Then, the visualizer allows the floor to be placed in geo coordinates.
-
-[TODO: more explanation coming soon]
-
-*Note: we want to do this step in staging so users will not see unplaced floor data.*
-
-## Step 4
-
-The [serializer](https://github.com/ScottyLabs/cmumaps/tree/main/apps/data/floorplans/serializer) will read from the database and serialize the data to JSONs in S3 bucket.
-
-## Step 5
-
-The deserializer will read the JSON data from S3 bucket and populate the database in Prod.
-
-## Step 6
-
-The visualizer in Prod allows us to quickly add POIs (points of interest) that users can immediately see.
+- When using the deserializer, make sure test locally, in staging, and thenin prod.
