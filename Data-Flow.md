@@ -22,8 +22,12 @@ The svgs are rescaled to fit in a [1920x1080](https://en.wikipedia.org/wiki/1080
 
 ### Step 3
 
-The svgs are deserialized, tested locally and in staging. It also needs to be placed in the visualizer to be in geo-coordinates.
+The svgs are deserialized locally and placed in the visualizer to be in geo-coordinates.
 
 ### Step 4
 
-The svgs are deserialized to and used in production DB.
+The svgs are deserialized to and tested in staging.
+
+### Step 5
+
+The svgs are deserialized to and used in production.
