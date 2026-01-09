@@ -48,4 +48,7 @@ The dev container setup is recommended and automated.
    - Environment variables such as DATABASE_URL needs to be changed. 
      - `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps"` ?
 
-2. Recommended: install extensions and use settings listed in `https://github.com/ScottyLabs/cmumaps/blob/main/.devcontainer/devcontainer.json`.
+2. `.devcontainer/post-create.sh`
+
+3. Recommended: install extensions and use settings listed in
+   `https://github.com/ScottyLabs/cmumaps/blob/main/.devcontainer/devcontainer.json`.
