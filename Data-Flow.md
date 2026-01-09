@@ -7,8 +7,22 @@
 
 - Production is the only environment with the serializer.
 
-- When using the deserializer, make sure test locally, in staging, and then in prod.
+- When using the deserializer, make sure to test locally and in staging before use in prod.
 
 ## Steps From FMS to DB
 
-Scraper scrapes the svgs from the [FMS website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q). 
+### Step 1
+
+Scraper scrapes the svgs from the [FMS website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q)and stores it in the S3 bucket `floorplans/svgs` folder.
+
+### Step 2
+
+The svgs are rescaled to fit in a [1920x1080](https://en.wikipedia.org/wiki/1080p) rectangle.
+
+### Step 3
+
+The svgs are deserialized, tested locally and in staging. It also needs to be placed in the visualizer to be in geo-coordinates.
+
+### Step 4
+
+The svgs are deserialized to and used in production DB.
