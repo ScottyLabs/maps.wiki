@@ -18,7 +18,8 @@ The [scraper](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow/src/
 
 ### Step 2
 
-The svgs are rescaled to fit in a [1920x1080](https://en.wikipedia.org/wiki/1080p) rectangle.
+The svgs are rescaled to fit in a [1920x1080](https://en.wikipedia.org/wiki/1080p) rectangle. 
+The nodes and edges are generated. 
 
 ### Step 3
 
