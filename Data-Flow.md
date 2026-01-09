@@ -1,5 +1,5 @@
-![Data Flow Diagram](dataflow/01-08-2026.png)
-*You can regenerate this diagram by pasting the [linked code](dataflow/01-08-2026.json) into [Excalidraw](https://www.excalidraw.com/).*
+![Data Flow Diagram](dataflow/2026-01-08.png)
+*You can regenerate this diagram by pasting the [linked code](dataflow/2026-01-08.json) into [Excalidraw](https://www.excalidraw.com/).*
 
 # Steps
 
