@@ -17,6 +17,6 @@ If you aren't allowed to commit, try the following:
 
 The easiest option is to run `git push` from command line outside the dev container. 
 
-## Biome Formatter
+## Extension Issue in Editor
 
-If you are not able to use Biome as a formatter, you can try reloading the window or restarting the extension.
+Try reloading the window or restarting the extension, applies to Biome, MyPy, etc.
