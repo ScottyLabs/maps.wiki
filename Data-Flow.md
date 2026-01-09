@@ -8,8 +8,9 @@
 - Production is the only environment with the serializer.
 
 - When using the deserializer, make sure to test locally and in staging before use in prod.
+  - E.g: `graph.json and buildings.json`
 
-## Steps From FMS to DB
+## Deserialization Process for `floorplans.json`
 
 ### Step 1
 
