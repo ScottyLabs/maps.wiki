@@ -6,7 +6,7 @@
 **DB**: [PostgreSQL](https://www.postgresql.org/) + [Prisma](https://www.prisma.io/)
 
 **Linting**: [EditorConfig](https://github.com/editorconfig-checker/editorconfig-checker) +
-[markdownLint](https://github.com/DavidAnson/markdownlint-cli2) + 
+[markdownlint](https://github.com/DavidAnson/markdownlint-cli2) + 
 [syncpack](https://jamiemason.github.io/syncpack/) + 
 [tsc](https://www.typescriptlang.org/docs/handbook/compiler-options.html) + 
 [biome](https://biomejs.dev/) + 
