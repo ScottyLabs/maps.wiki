@@ -1,11 +1,15 @@
 ## Dev Container Setup
 
-Prerequisites: [Docker](https://docs.docker.com/get-docker/) and [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
+**Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
 
 1. Clone and open the repository locally in VS Code (or any other IDE that supports Dev Containers).
+
 2. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
+
    - Or open the command palette and run the command `Dev Containers: Reopen in Container`.
+
 3. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
+
 4. Visit the respective README files to start developing!
    - Web: [apps/web/README.md](apps/web/README.md)
    - Visualizer: [apps/visualizer/README.md](apps/visualizer/README.md)
@@ -33,4 +37,15 @@ If you see errors about 'port in use', use `lsof -i :5432` to find the process u
 
 ## Script Setup
 
-The dev container setup is recommended and automated, but if you prefer to set up the environment manually or the dev container didn't work, follow the instructions below to manually set up the environment.
+The dev container setup is recommended and automated.
+
+**Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Homebrew](https://brew.sh/).
+
+1. `docker compose -f .devcontainer/docker-compose.yml up -d`
+
+   - The ports forwarding needs to be defined
+
+   - Environment variables such as DATABASE_URL needs to be changed. 
+     - DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps" ?
+
+2. Recommended: install extensions and use settings listed in `https://github.com/ScottyLabs/cmumaps/blob/main/.devcontainer/devcontainer.json`.
