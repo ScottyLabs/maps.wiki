@@ -10,7 +10,7 @@ Prerequisites: [Docker](https://docs.docker.com/get-docker/) and [Dev Containers
    - Web: [apps/web/README.md](apps/web/README.md)
    - Visualizer: [apps/visualizer/README.md](apps/visualizer/README.md)
    - Server: [apps/server/README.md](apps/server/README.md)
-   - Data: [apps/datafow/README.md](apps/dataflow/README.md)
+   - Data: [apps/dataflow/README.md](apps/dataflow/README.md)
    - Scripts: [scripts/README.md](scripts/README.md)
 
 ### Troubleshooting
