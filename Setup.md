@@ -46,6 +46,6 @@ The dev container setup is recommended and automated.
    - The ports forwarding needs to be defined
 
    - Environment variables such as DATABASE_URL needs to be changed. 
-     - DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps" ?
+     - `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps"` ?
 
 2. Recommended: install extensions and use settings listed in `https://github.com/ScottyLabs/cmumaps/blob/main/.devcontainer/devcontainer.json`.
