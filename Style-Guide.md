@@ -22,7 +22,7 @@
 
 **Constants**: SCREAM_CASE
 
-When importing from classes starting with _, it is an anti pattern if it is not a relative import.
+When importing from modules whose names start with an underscore, it is considered an anti‑pattern if the import is not relative within the same package, since such modules are meant to be private implementation details.
 
 ### Everything Else
 
