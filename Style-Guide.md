@@ -22,6 +22,8 @@
 
 **Constants**: SCREAM_CASE
 
+When importing from classes starting with _, it is an anti pattern if it is not a relative import.
+
 ### Everything Else
 
 **kebab-case**: (github-branch-name, image-name, folder-name)
