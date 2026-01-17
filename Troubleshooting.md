@@ -1,3 +1,15 @@
+## Dev Container
+
+If you see the following error when opening the Dev Container, check this [issue](https://github.com/microsoft/vscode-remote-release/issues/9452).
+```
+2024-01-29 17:48:50.785 [error] Error: unable to get issuer certificate
+  at TLSSocket.onConnectSecure (node:_tls_wrap:1543:34)
+  at TLSSocket.emit (node:events:513:28)
+  at TLSSocket._finishInit (node:_tls_wrap:962:8)
+  at ssl.onhandshakedone (node:_tls_wrap:746:12) remote-containers.createDevContainerFile {"value":"ms-vscode-remote.remote-containers","_lower":"ms-vscode-remote.remote-containers"}
+```
+
+
 ## Committing Tips
 
 If you aren't allowed to commit, try the following:
