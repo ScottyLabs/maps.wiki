@@ -24,4 +24,8 @@ an in-memory graph, which is a very good use case for a microservice architectur
 However, with our scope of CMU community, we would never need to scale to more than one server
 for the path finding service, so it is just simpler to have a monolith.
 
-## 
+## README vs WIKI
+
+Put functionality overview of each directory in README. Otherwise use the Wiki for easy and quick updating.
+
+(I am so tired of syncing between staging and main for README changes... 😮‍💨)
