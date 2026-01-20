@@ -1,6 +1,6 @@
 ## Dev Container
 
-If you see the following error when opening the Dev Container, check this [issue](https://github.com/microsoft/vscode-remote-release/issues/9452).
+If you see the following error when opening the Dev Container, check this [issue](https://github.com/microsoft/vscode-remote-release/issues/11425).
 ```
 2024-01-29 17:48:50.785 [error] Error: unable to get issuer certificate
   at TLSSocket.onConnectSecure (node:_tls_wrap:1543:34)
