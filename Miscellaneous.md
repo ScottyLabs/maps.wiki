@@ -1,7 +1,7 @@
 ## Tech Stack
 
 
-## Wait
+## Monolith vs Microservice
 
 CMU Maps server is a monolith application. You might wonder why we chose to not
 use a microservice architecture. Indeed, the Path Finding service needs to construct
