@@ -17,13 +17,21 @@
    - Data: [apps/dataflow/README.md](apps/dataflow/README.md)
    - Scripts: [scripts/README.md](scripts/README.md)
 
-### Troubleshooting
+## Troubleshooting
 
-#### Dev Container Installation Issues
+### Git submodule
+
+```
+git submodule update --init --recursive
+```
+
+If you want to clone with https instead of ssh, see this [Stack Overflow post](https://stackoverflow.com/questions/66536953/git-can-you-clone-via-https-even-if-ssh-style-gitgithub-is-used).
+
+### Dev Container Installation Issues
 
 Check if the Docker Desktop version is up to date.
 
-#### Post Create Script Failure
+### Post Create Script Failure
 
 If the post create command in dev container fails, you can manually run the post create script in the container by running the following command in the root directory:
 
@@ -31,7 +39,7 @@ If the post create command in dev container fails, you can manually run the post
 ./.devcontainer/post-create.sh
 ```
 
-#### Port in Use Error
+### Port in Use Error
 
 If you see errors about 'port in use', use `lsof -i :5432` to find the process using that port and kill it with `kill -9 <PID>`.
 
