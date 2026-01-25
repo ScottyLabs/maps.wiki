@@ -22,7 +22,7 @@
 ### Git submodule
 
 ```
-git submodule update --init --recursive
+git submodule update --init --recursive --remote
 ```
 
 If you want to clone with https instead of ssh, see this [Stack Overflow post](https://stackoverflow.com/questions/66536953/git-can-you-clone-via-https-even-if-ssh-style-gitgithub-is-used).
