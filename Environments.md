@@ -44,3 +44,8 @@ The development environment is used for verifying a PR before merging to staging
 - [api.maps.slabs-dev.org](http://api.maps.slabs-dev.org)
 
 **Clerk**: development
+
+### Note:
+
+Using Railway PR environment probably could achieve automation of the development environment for every PR,
+but would be unnecessarily costly since most PRs won't affect the server. Might be worth it to revisit in the future.
