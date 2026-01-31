@@ -59,5 +59,4 @@ If you see errors about 'port in use', use `lsof -i :5432` to find the process u
 
 2. Run `.devcontainer/post-create.sh`
 
-3. Install recommended extensions. You can view them by opening the command palette and 
-   run the command `Extensions: Show Recommended Extensions`.
+3. Continue from step 4 in Dev Container Setup.
