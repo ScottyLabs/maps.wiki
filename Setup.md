@@ -57,4 +57,7 @@ If you see errors about 'port in use', use `lsof -i :5432` to find the process u
    - Environment variables such as DATABASE_URL needs to be changed. 
      - `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps"` ?
 
-2. `.devcontainer/post-create.sh`
+2. Run `.devcontainer/post-create.sh`
+
+3. Install recommended extensions. You can view them by opening the command palette and 
+   run the command `Extensions: Show Recommended Extensions`.
