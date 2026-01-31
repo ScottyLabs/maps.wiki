@@ -4,13 +4,13 @@
 
 ## Priority
 
-`P0`: Work on this issue immediately, even if it means stopping your current issue.
+- `P0`: Work on this issue immediately, even if it means stopping your current issue.
 
-`P1`: Prioritize this issue when selecting your next issue.
+- `P1`: Prioritize this issue when selecting your next issue.
 
-`P2`: Default priority.
+- `P2`: Default priority.
 
-No priority assigned: Avoid picking this issue when selecting your next issue.
+- No priority assigned: Avoid picking this issue when selecting your next issue.
 
 ## Display
 
