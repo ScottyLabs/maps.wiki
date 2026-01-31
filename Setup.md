@@ -10,7 +10,10 @@
 
 3. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
 
-4. Visit the respective README files to start developing!
+4. Install recommended extensions. You can view them by opening the command palette and 
+   run the command `Extensions: Show Recommended Extensions`.
+
+5. Visit the respective README files to start developing!
    - Web: [apps/web/README.md](apps/web/README.md)
    - Visualizer: [apps/visualizer/README.md](apps/visualizer/README.md)
    - Server: [apps/server/README.md](apps/server/README.md)
@@ -45,8 +48,6 @@ If you see errors about 'port in use', use `lsof -i :5432` to find the process u
 
 ## Script Setup
 
-The dev container setup is recommended and automated.
-
 **Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Homebrew](https://brew.sh/).
 
 1. `docker compose -f .devcontainer/docker-compose.yml up -d`
@@ -57,6 +58,3 @@ The dev container setup is recommended and automated.
      - `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps"` ?
 
 2. `.devcontainer/post-create.sh`
-
-3. Recommended: install extensions and use settings listed in
-   `https://github.com/ScottyLabs/cmumaps/blob/main/.devcontainer/devcontainer.json`.
