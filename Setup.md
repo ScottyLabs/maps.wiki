@@ -46,7 +46,7 @@ If the post create command in dev container fails, you can manually run the post
 
 ### Port in Use Error
 
-If you see 'port in use' error, use `lsof -i :<PORT>` to find the process using that port and kill it with `kill -9 <PID>`.
+If you see "port in use" error, use `lsof -i :<PORT>` to find the process using that port and kill it with `kill -9 <PID>`.
 
 ## Script Setup
 
