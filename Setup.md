@@ -6,9 +6,9 @@
 
 2. Initialize the git submodule with the following command:
 
-```
-git submodule update --init --recursive --remote
-```
+   ```
+   git submodule update --init --recursive --remote
+   ```
 
 3. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
 
@@ -52,6 +52,8 @@ If you see errors about 'port in use', use `lsof -i :5432` to find the process u
 
 **Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Homebrew](https://brew.sh/).
 
+Replace step 3 and 4 in Dev Container Setup with:
+
 1. `docker compose -f .devcontainer/docker-compose.yml up -d`
 
    - The ports forwarding needs to be defined
@@ -60,5 +62,3 @@ If you see errors about 'port in use', use `lsof -i :5432` to find the process u
      - `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps"` ?
 
 2. Run `.devcontainer/post-create.sh`
-
-3. Continue from step 4 in Dev Container Setup.
