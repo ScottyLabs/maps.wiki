@@ -4,16 +4,22 @@
 
 1. Clone and open the repository locally in VS Code (or any other IDE that supports Dev Containers).
 
-2. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
+2. Initialize the git submodule with the following command:
+
+```
+git submodule update --init --recursive --remote
+```
+
+3. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
 
    - Or open the command palette and run the command `Dev Containers: Reopen in Container`.
 
-3. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
+4. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
 
-4. Install recommended extensions. You can view them by opening the command palette and 
+5. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
 
-5. Visit the respective README files to start developing!
+6. Visit the respective README files to start developing!
    - Web: [apps/web/README.md](apps/web/README.md)
    - Visualizer: [apps/visualizer/README.md](apps/visualizer/README.md)
    - Server: [apps/server/README.md](apps/server/README.md)
@@ -23,10 +29,6 @@
 ## Troubleshooting
 
 ### Git submodule
-
-```
-git submodule update --init --recursive --remote
-```
 
 If you want to clone with https instead of ssh, see this [Stack Overflow post](https://stackoverflow.com/questions/66536953/git-can-you-clone-via-https-even-if-ssh-style-gitgithub-is-used).
 
