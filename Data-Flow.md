@@ -16,9 +16,9 @@
 
 The [scraper](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow/src/scraper) scrapes the svgs from the [FMS website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q) and stores it in the S3 bucket `floorplans/svgs` folder.
 
-### Step 2
+Backup link: https://www.cmu.edu/enterprise-space/database/index.html
 
-https://www.cmu.edu/enterprise-space/database/index.html
+### Step 2
 
 The svgs are rescaled to fit in a [1920x1080](https://en.wikipedia.org/wiki/1080p) rectangle. 
 The nodes and edges are generated. Info such as room aliases and more strict types are reattached to rooms.
