@@ -14,7 +14,7 @@
 - [Scraper code](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow/src/scraper) 
   - OSM Scraper: uses https://wiki.openstreetmap.org/wiki/Overpass_API
 
-  - ESIM Scraper: https://www.arcgis.com/home/item.html?id=0a8e645dc06d43f1b197b2ea2c2b876e
+  - ESIM Scraper scrapes the [CMU Building ArcGIS layer](https://www.arcgis.com/home/item.html?id=0a8e645dc06d43f1b197b2ea2c2b876e).
 
   - FMS Scraper scrapes the svgs from the [FMS website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q) and stores it in the S3 bucket `floorplans/svgs` folder.
     - Backup link: https://www.cmu.edu/enterprise-space/database/index.html
