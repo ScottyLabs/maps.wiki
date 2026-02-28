@@ -7,16 +7,17 @@
 
 - Production is the only environment with the serializer.
 
-- When using the deserializer, make sure to test locally and in staging before use in prod.
-  - E.g: `graph.json and buildings.json`
+## Steps
 
-## Deserialization Process for `floorplans.json`
+### Step 1: scraping 
 
-### Step 1
+- [Scraper code](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow/src/scraper) 
+  - OSM Scraper: uses https://wiki.openstreetmap.org/wiki/Overpass_API
 
-The [scraper](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow/src/scraper) scrapes the svgs from the [FMS website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q) and stores it in the S3 bucket `floorplans/svgs` folder.
+  - ESIM Scraper: https://www.arcgis.com/home/item.html?id=0a8e645dc06d43f1b197b2ea2c2b876e
 
-Backup link: https://www.cmu.edu/enterprise-space/database/index.html
+  - FMS Scraper scrapes the svgs from the [FMS website](https://fmsystems.cmu.edu/FMInteract/ShowDrawingView.aspx?file_code=L0&bldgcode%2Bfloorcode%2Boptn=073%20%20%20%20%20%20%201%20%20%20&bldgcode=073%20%20%20%20%20%20%20&floorcode=1%20%20%20&act_code=Q) and stores it in the S3 bucket `floorplans/svgs` folder.
+    - Backup link: https://www.cmu.edu/enterprise-space/database/index.html
 
 ### Step 2
 
