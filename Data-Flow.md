@@ -18,6 +18,8 @@ The [scraper](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow/src/
 
 ### Step 2
 
+https://www.cmu.edu/enterprise-space/database/index.html
+
 The svgs are rescaled to fit in a [1920x1080](https://en.wikipedia.org/wiki/1080p) rectangle. 
 The nodes and edges are generated. Info such as room aliases and more strict types are reattached to rooms.
 
