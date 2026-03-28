@@ -24,6 +24,7 @@
 
 ### OpenStreetMap
 - Provides the building geometry that is used to rebuild the final ESIM `buildings.json`.
+- Provides the nodes and connections for roads, sidewalks, and any other passages outside of buildings in the `outside-graph.json`
 
 
 ## Steps
@@ -36,7 +37,7 @@ S3 bucket link: <https://minio.scottylabs.org/browser/cmumaps>
 
 Data sources:
 
-- OSM Scraper uses the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) to scrape outside graph from OpenStreetMa.
+- OSM Scraper uses the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) to scrape outside graph from OpenStreetMaps.
 
 - ESIM Scraper scrapes the [CMU Building ArcGIS layer](https://www.arcgis.com/home/item.html?id=0a8e645dc06d43f1b197b2ea2c2b876e).
 
